@@ -1,3 +1,5 @@
 /build_simplified_doc.py
 /optimize_doc.py
 .claude
+.idea/
+**/target/
